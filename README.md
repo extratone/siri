@@ -531,6 +531,8 @@
 
 |  **Siri Command** | Response |
 | :--- | :--- |
+|  **Open Safari** | Opens Safari application. |
+|  **Open Home Screen** | Opens the home screen. |
 |  **Battery life.** | Returns the battery charge as a percentage. |
 |  **Turn off Bluetooth.** | Turns off Bluetooth radio. |
 |  **Turn on Dark Mode.** | Activates Dark Mode. |
